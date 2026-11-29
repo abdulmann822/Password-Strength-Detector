@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #263b59);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.main-container {
+    background: white;
+    width: 100%;
+    max-width: 460px;
+    padding: 40px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #17243a;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    color: #263449;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.password-box {
+    display: flex;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.password-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.password-box button {
+    padding: 0 15px;
+    background: #edf2f7;
+    border: none;
+    cursor: pointer;
+    color: #263449;
+}
+
+.check-button {
+    width: 100%;
+    padding: 15px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.check-button:hover {
+    background: #1d4ed8;
+}
+
+.check-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.result {
+    margin-top: 28px;
+}
+
+.result h2 {
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.progress-container {
+    height: 10px;
+    width: 100%;
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    transition: width 0.4s;
+    border-radius: 20px;
+}
+
+#resultMessage {
+    color: #64748b;
+    margin-top: 13px;
+    font-size: 14px;
+}
+
+.weak {
+    color: #dc2626;
+}
+
+.medium {
+    color: #d97706;
+}
+
+.strong {
+    color: #16a34a;
+}
+
+#progressBar.weak {
+    background: #dc2626;
+}
+
+#progressBar.medium {
+    background: #f59e0b;
+}
+
+#progressBar.strong {
+    background: #16a34a;
+}
+
+.error {
+    color: #dc2626;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.hidden {
+    display: none;
+}
+
+.footer {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 35px;
+}

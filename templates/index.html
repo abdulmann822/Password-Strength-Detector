@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Detector</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="logo">🔐</div>
+
+        <h1>Password Strength Detector</h1>
+
+        <p class="subtitle">
+            Check the strength of your password using Machine Learning.
+        </p>
+
+        <div class="input-group">
+
+            <label for="password">Enter Your Password</label>
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    maxlength="256"
+                >
+
+                <button type="button" id="togglePassword">
+                    Show
+                </button>
+
+            </div>
+
+        </div>
+
+        <button id="checkButton" class="check-button">
+            Check Password Strength
+        </button>
+
+        <div id="result" class="result hidden">
+
+            <h2 id="strengthText"></h2>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="resultMessage"></p>
+
+        </div>
+
+        <p id="errorMessage" class="error"></p>
+
+        <div class="footer">
+            Powered by Random Forest Machine Learning
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
